@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">trabalho_M2</string>
+    <string name="hint_cpf">CPF</string>
+    <string name="hint_password">Senha</string>
+    <string name="btn_login">Entrar</string>
+    <string name="error_title">Erro</string>
+    <string name="error_invalid_credentials">Credenciais inválidas!</string>
+    <string name="hint_num1">Número 1</string>
+    <string name="hint_num2">Número 2</string>
+    <string name="result_label">Resultado: %1$s</string>
+    <string name="btn_share">Compartilhar</string>
+    <string name="share_via">Compartilhar via</string>
+    <string name="result_lavel">Resultado %1$s</string>
+    <string name="plusSign">+</string>
+    <string name="minusSign">-</string>
+    <string name="multiSign">*</string>
+    <string name="divSign">/</string>
+    <string name="resultado">Resultado:</string>
+    <string name="compartilhar">Compartilhar</string>
+    <string name="numero_2">Número 2</string>
+    <string name="numero_1">Número 1</string>
+    <string name="calculadora">Calculadora</string>
+</resources>
